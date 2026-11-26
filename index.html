@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зелена кауза</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f7f0;
+            margin: 0;
+            color: #333;
+        }
+        header {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #226b43;
+            padding: 10px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+        img {
+            width: 100%;
+            max-width: 600px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #b7dfb9;
+        }
+        input, textarea {
+            display: block;
+            margin: 8px 0 15px;
+            padding: 8px;
+            width: 90%;
+            max-width: 400px;
+        }
+        button {
+            background-color: #2e8b57;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #226b43;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Зелена кауза</h1>
+        <p>Заедно можем да спасим природата!</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#kampania">За кампанията</a></li>
+            <li><a href="#saveti">Еко съвети</a></li>
+            <li><a href="#registracia">Регистрация</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="kampania">
+            <h2>За кампанията</h2>
+            <article>
+                <h3>Опазване на околната среда</h3>
+                <p>
+                    Нашата кампания има за цел да насърчи хората
+                    да пазят природата, да рециклират и да намалят
+                    замърсяването. Всеки може да помогне с малки
+                    действия в ежедневието си.
+                </p>
+                <img
+                    src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+                    alt="Зелена гора и природа">
+            </article>
+        </section>
+        <section id="saveti">
+            <h2>Еко съвети</h2>
+            <h3>Как да помагаме на природата?</h3>
+            <ul>
+                <li>Рециклирайте отпадъците.</li>
+                <li>Използвайте по-малко пластмаса.</li>
+                <li>Пестете вода и електричество.</li>
+            </ul>
+            <h3>Таблица с еко съвети</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Дейност</th>
+                        <th>Полза</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Рециклиране</td>
+                        <td>Намалява отпадъците</td>
+                    </tr>
+                    <tr>
+                        <td>Засаждане на дървета</td>
+                        <td>Подобрява въздуха</td>
+                    </tr>
+                    <tr>
+                        <td>Пестене на вода</td>
+                        <td>Запазва природните ресурси</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="registracia">
+            <h2>Регистрация на доброволци</h2>
+            <p>Присъедини се към нашата кампания!</p>
+            <form>
+                <label for="name">Име:</label>
+                <input type="text" id="name"
+                       name="name" required>
+                <label for="email">Имейл:</label>
+                <input type="email" id="email"
+                       name="email" required>
+                <label for="motivation">Защо искаш да участваш?</label>
+                <textarea id="motivation" name="motivation"
+                          rows="5"></textarea>
+                <button type="submit">Изпрати</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Зелена кауза – Пази природата!</p>
+    </footer>
+</body>
+</html>
